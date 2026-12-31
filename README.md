@@ -64,7 +64,7 @@ check how stable each model is under perturbation.
 
 ## How to Run
 
-1. Bias_Aware_Graph_Recommender.ipynb
+1. Open Bias_Aware_Graph_Recommender.ipynb
 2. Upload the MovieLens data files when prompted
 3. Run all cells from top to bottom: Runtime > Run all
 
